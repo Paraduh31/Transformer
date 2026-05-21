@@ -1,0 +1,11 @@
+```text
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+
+# Data/Outputs
+*.png
